@@ -1,131 +1,131 @@
-# Telegram — come comunicare con gli agenti
+# Telegram — how to communicate with your agents
 
-Una volta configurato il bot, puoi controllare tutti i tuoi agenti direttamente da Telegram — senza aprire il browser.
+Once your bot is set up, you can control all your agents directly from Telegram — without opening your browser.
 
-Gli agenti ti mandano messaggi automaticamente quando completano un task. Tu puoi rispondergli o mandargli comandi che iniziano con `/`.
+Agents send you messages automatically when they complete a task. You can reply to them or send commands that start with `/`.
 
 ---
 
-## Comandi principali
+## Main commands
 
 ### `/start`
-Mostra l'elenco di tutti i comandi disponibili.
+Shows a list of all available commands.
 
 ---
 
 ### `/status`
-Mostra lo stato generale: quanti agenti hai, quanti sono attivi, se c'è un problema.
+Shows the general status: how many agents you have, how many are active, if there's a problem.
 
 ```
 MyCow Status
 Emergency stop: no
-Agenti: 3
-Cron attivi: 3
-Heartbeat attivi: 2
+Agents: 3
+Active crons: 3
+Active heartbeats: 2
 ```
 
 ---
 
 ### `/agents`
-Mostra la lista di tutti i tuoi agenti.
+Shows a list of all your agents.
 
 ```
-Agenti
-- notizie-mattina
-- monitor-prezzi
-- report-settimanale
-```
-
----
-
-### `/run nome-agente`
-Esegui subito un agente, senza aspettare l'orario programmato.
-
-```
-/run notizie-mattina
-```
-
-L'agente si avvia e ti manda i risultati entro un minuto.
-
----
-
-### `/pause nome-agente`
-Metti in pausa un agente. Non eseguirà più i task programmati finché non lo riprendi.
-
-```
-/pause notizie-mattina
-```
-
-Utile quando vai in vacanza e non vuoi ricevere messaggi.
-
----
-
-### `/resume nome-agente`
-Riprendi un agente messo in pausa.
-
-```
-/resume notizie-mattina
+Agents
+- morning-news
+- price-monitor
+- weekly-report
 ```
 
 ---
 
-### `/logs nome-agente`
-Mostra gli ultimi 5 log — utile per capire se c'è stato un problema.
+### `/run agent-name`
+Run an agent right now, without waiting for its scheduled time.
 
 ```
-/logs notizie-mattina
+/run morning-news
 ```
 
-Risposta:
+The agent starts and sends you results within a minute.
+
+---
+
+### `/pause agent-name`
+Pause an agent. It won't run its scheduled tasks until you resume it.
+
 ```
-Ultimi log — notizie-mattina
+/pause morning-news
+```
+
+Useful when you're on vacation and don't want to receive messages.
+
+---
+
+### `/resume agent-name`
+Resume a paused agent.
+
+```
+/resume morning-news
+```
+
+---
+
+### `/logs agent-name`
+Shows the last 5 logs — useful to understand if something went wrong.
+
+```
+/logs morning-news
+```
+
+Response:
+```
+Latest logs — morning-news
 2026-04-05 08:00 [cron] ok (23s)
 2026-04-04 08:00 [cron] ok (19s)
-2026-04-03 08:00 [cron] errore (timeout)
+2026-04-03 08:00 [cron] error (timeout)
 ```
 
 ---
 
-### `/schedule nome-agente`
-Mostra quando è programmata la prossima esecuzione.
+### `/schedule agent-name`
+Shows when the next execution is scheduled.
 
 ```
-/schedule notizie-mattina
-→ prossimo: domani alle 08:00
+/schedule morning-news
+→ next: tomorrow at 08:00
 ```
 
 ---
 
 ### `/stop`
-⚠️ **Ferma immediatamente tutti gli agenti.**
+⚠️ **Stops all agents immediately.**
 
-Usalo solo in caso di emergenza. Per riabilitare, vai nella dashboard → Settings → "Riabilita agenti" (oppure cancella il file `EMERGENCY_STOP` dalla cartella MyCow).
+Use only in emergencies. To re-enable, go to the dashboard → Settings → "Re-enable agents" (or delete the `EMERGENCY_STOP` file from the MyCow folder).
 
-Per fermare un solo agente:
+To stop just one agent:
 ```
-/stop notizie-mattina
+/stop morning-news
 ```
 
 ---
 
 ### `/skills`
-Mostra le skill installate nel sistema.
+Shows the skills installed in the system.
 
 ---
 
-## Scrivi messaggi liberi
+## Send free messages
 
-Puoi anche scrivere direttamente all'agente senza comandi `/`. Il messaggio viene inoltrato all'agente e lui ti risponde.
+You can also write directly to the agent without `/` commands. The message gets forwarded to the agent and it responds.
 
 ```
-Tu: Puoi cercarmi anche le notizie di Serie A?
-Agente: Certo! Ecco le ultime notizie di Serie A...
+You: Can you also search for Premier League news?
+Agent: Sure! Here are the latest Premier League news...
 ```
 
 ---
 
-## Non ricevo messaggi — cosa fare
+## I'm not receiving messages — what to do
 
-1. Manda `/status` al bot — se risponde, il bot funziona
-2. Prova `/run nome-agente` per testare manualmente
-3. Se non risponde nulla → [Domande frequenti](FAQ)
+1. Send `/status` to the bot — if it responds, the bot is working
+2. Try `/run agent-name` to test manually
+3. If it doesn't respond → [FAQ](FAQ)

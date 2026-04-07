@@ -1,127 +1,127 @@
-# Domande frequenti
+# Frequently Asked Questions
 
 ---
 
-## Installazione
+## Installation
 
-### "Python non trovato"
+### "Python not found"
 
-Python non è installato o manca dal PATH.
+Python is not installed or not in your PATH.
 
-1. Scarica Python da [python.org](https://python.org/downloads)
-2. Su Windows: durante l'installazione spunta **"Add Python to PATH"** ✅
-3. Chiudi e riapri il terminale
-4. Riprova l'installazione
-
----
-
-### "Node.js non trovato" o "claude non trovato"
-
-1. Scarica Node.js da [nodejs.org](https://nodejs.org) — versione LTS
-2. Installalo con le opzioni default
-3. Chiudi e riapri il terminale
-4. Esegui `npm install -g @anthropic-ai/claude-code`
-5. Riprova
+1. Download Python from [python.org](https://python.org/downloads)
+2. On Windows: during installation check **"Add Python to PATH"** ✅
+3. Close and reopen the terminal
+4. Try the installation again
 
 ---
 
-### Il browser non si apre con `mycow start`
+### "Node.js not found" or "claude not found"
 
-Apri manualmente il browser su: `http://localhost:3333`
+1. Download Node.js from [nodejs.org](https://nodejs.org) — LTS version
+2. Install it with default options
+3. Close and reopen the terminal
+4. Run `npm install -g @anthropic-ai/claude-code`
+5. Try again
 
-Se la pagina non carica, controlla il terminale per eventuali messaggi di errore.
+---
+
+### Browser doesn't open with `mycow start`
+
+Open your browser manually and go to: `http://localhost:3333`
+
+If the page doesn't load, check the terminal for any error messages.
 
 ---
 
 ## Telegram
 
-### Ho creato il bot ma non ricevo messaggi
+### I created the bot but don't receive messages
 
-Controlla nell'ordine:
+Check in order:
 
-1. **Il token è giusto?** — Apri `.env`, verifica `TELEGRAM_BOT_TOKEN` (niente spazi o virgolette)
-2. **Il Chat ID è giusto?** — Verificalo con [@userinfobot](https://t.me/userinfobot)
-3. **Hai avviato una conversazione con il bot?** — Cerca il tuo bot su Telegram e clicca **Start**
-4. **Il daemon è in esecuzione?** — Nel terminale deve esserci "MyCow avviato"
-
----
-
-### Il bot non risponde ai comandi `/`
-
-- Clicca **Start** nella chat con il bot (deve essere avviata almeno una volta)
-- Il tuo Chat ID deve essere in `.env` nel campo `TELEGRAM_CHAT_ID`
-- Prova con `/status`
+1. **Is the token correct?** — Open `.env`, check `TELEGRAM_BOT_TOKEN` (no spaces or quotes)
+2. **Is the Chat ID correct?** — Verify it with [@userinfobot](https://t.me/userinfobot)
+3. **Have you started a conversation with the bot?** — Search for your bot on Telegram and click **Start**
+4. **Is the daemon running?** — The terminal should show "MyCow started"
 
 ---
 
-### "chat_id non autorizzato"
+### Bot doesn't respond to `/` commands
 
-Il tuo Chat ID non è nella lista degli autorizzati. Trovalo con [@userinfobot](https://t.me/userinfobot) e aggiornalo in `.env`. Poi riavvia MyCow.
-
----
-
-## Agenti
-
-### L'agente non si esegue all'orario programmato
-
-1. MyCow deve essere in esecuzione — lascia il terminale aperto con `mycow start`
-2. Dalla dashboard verifica che l'agente non sia "In pausa"
-3. Controlla la scheda **Cron** nella pagina dell'agente — deve esserci una "Prossima esecuzione"
-4. Verifica che non esista un file `EMERGENCY_STOP` nella cartella MyCow — se c'è, cancellalo
+- Click **Start** in the chat with the bot (must be started at least once)
+- Your Chat ID must be in `.env` in the `TELEGRAM_CHAT_ID` field
+- Try with `/status`
 
 ---
 
-### L'agente va in errore o timeout
+### "chat_id not authorized"
 
-Gli agenti hanno 5 minuti per completare il task. Se è troppo poco:
-
-- Semplifica il prompt — chiedi meno cose in una singola esecuzione
-- Prova un modello più veloce come `claude-haiku` (impostabile dalla dashboard)
-- Controlla la scheda **Log** per il messaggio di errore specifico
+Your Chat ID is not in the authorized list. Find it with [@userinfobot](https://t.me/userinfobot) and update it in `.env`. Then restart MyCow.
 
 ---
 
-### L'agente non cerca su internet
+## Agents
 
-1. Vai su **Skills** nella dashboard
-2. Clicca **Installa** accanto a `brave-search`
-3. Aggiungi `BRAVE_API_KEY` nel file `.env` ([ottienila gratis](https://brave.com/search/api/))
-4. Riavvia MyCow
-5. Nella pagina dell'agente → Tab Skills → attiva `brave-search`
+### Agent doesn't run at the scheduled time
+
+1. MyCow must be running — keep the terminal open with `mycow start`
+2. From the dashboard verify the agent is not "Paused"
+3. Check the **Cron** tab on the agent's page — there should be a "Next execution"
+4. Verify no `EMERGENCY_STOP` file exists in the MyCow folder — if it does, delete it
 
 ---
 
-### Ho attivato il kill switch per sbaglio (`/stop`)
+### Agent errors or timeouts
 
-Il kill switch crea un file `EMERGENCY_STOP` nella cartella MyCow.
+Agents have 5 minutes to complete a task. If that's too short:
 
-Per riabilitare:
-1. Vai nella cartella MyCow (es. `C:\Users\tuonome\MyCow` su Windows)
-2. Cancella il file `EMERGENCY_STOP`
-3. Riavvia con `mycow start`
+- Simplify the prompt — ask for fewer things in one run
+- Try a faster model like `claude-haiku` (set from the dashboard)
+- Check the **Logs** tab for the specific error message
+
+---
+
+### Agent can't search the internet
+
+1. Go to **Skills** in the dashboard
+2. Click **Install** next to `brave-search`
+3. Add `BRAVE_API_KEY` to your `.env` file ([get it free](https://brave.com/search/api/))
+4. Restart MyCow
+5. On the agent's page → Skills tab → enable `brave-search`
+
+---
+
+### I accidentally activated the kill switch (`/stop`)
+
+The kill switch creates an `EMERGENCY_STOP` file in the MyCow folder.
+
+To re-enable:
+1. Go to the MyCow folder (e.g. `C:\Users\yourname\MyCow` on Windows)
+2. Delete the `EMERGENCY_STOP` file
+3. Restart with `mycow start`
 
 ---
 
 ## Dashboard
 
-### La dashboard non si apre
+### Dashboard won't open
 
-1. MyCow deve essere in esecuzione — nel terminale deve comparire "MyCow avviato"
-2. Vai su `http://localhost:3333` nel browser
-3. Se non carica, riavvia MyCow
-
----
-
-### Vedo "Nessun agente" ma ne ho già creati
-
-Verifica che la cartella `agents/` dentro la cartella MyCow contenga le sottocartelle dei tuoi agenti.
+1. MyCow must be running — the terminal should show "MyCow started"
+2. Go to `http://localhost:3333` in your browser
+3. If it doesn't load, restart MyCow
 
 ---
 
-## Hai ancora problemi?
+### I see "No agents" but I already created some
 
-Apri una segnalazione su [GitHub Issues](https://github.com/andreasozzo/MyCow/issues) descrivendo:
-- Cosa stavi cercando di fare
-- Cosa è successo
-- Sistema operativo (Windows / Mac / Linux)
-- Eventuali messaggi di errore
+Verify that the `agents/` folder inside the MyCow folder contains subfolders for your agents.
+
+---
+
+## Still having problems?
+
+Open an issue on [GitHub Issues](https://github.com/andreasozzo/MyCow/issues) describing:
+- What you were trying to do
+- What happened
+- Your operating system (Windows / Mac / Linux)
+- Any error messages

@@ -4,11 +4,14 @@
 
 ---
 
-**Inizia da qui**
-- [Installazione](Installazione)
-- [Idee — cosa puoi fare](Idee)
-- [Il tuo primo agente](Primo-Agente)
+**Getting Started**
+- [Getting Started](Getting-Started)
+- [Installation](Installation)
+- [Concepts](Concepts)
+- [Hello World Agent](Hello-World-Agent)
 
-**Usare MyCow**
-- [Telegram — i comandi](Telegram)
-- [Domande frequenti](FAQ)
+**Use MyCow**
+- [Your First Agent](Your-First-Agent)
+- [Ideas — what you can do](Ideas)
+- [Telegram — commands](Telegram)
+- [FAQ](FAQ)

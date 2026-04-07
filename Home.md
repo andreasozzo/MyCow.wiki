@@ -1,51 +1,51 @@
-# Benvenuto in MyCow 🐄
+# Welcome to MyCow 🐄
 
-MyCow ti permette di creare **agenti AI che lavorano per te in automatico** — anche mentre dormi.
+MyCow lets you create **AI agents that work for you automatically** — even while you sleep.
 
-Gli agenti usano Claude (la stessa AI con cui chatti) ma in modo diverso: invece di aspettare che tu faccia una domanda, **lavorano da soli**, a orari fissi, e ti mandano i risultati su **Telegram**.
-
----
-
-## Cosa puoi fare con MyCow
-
-> Non sai da dove partire? Questi sono esempi reali, pronti da usare.
-
-### 📰 Ricevi le notizie ogni mattina
-L'agente cerca le notizie più importanti e te le manda su Telegram alle 8:00. Tu apri il telefono e trovi già il riassunto.
-
-### 📈 Monitora i prezzi
-Vuoi sapere quando un prodotto scende di prezzo? L'agente controlla ogni ora e ti avvisa solo quando succede qualcosa.
-
-### 📋 Report settimanale automatico
-Ogni lunedì mattina ricevi un riassunto di quello che è successo nella settimana — email, task, aggiornamenti.
-
-### 💡 Reminder intelligenti
-L'agente ti manda promemoria personalizzati, non notifiche stupide — ti dice *perché* qualcosa è importante oggi.
-
-### 📂 Organizza file in automatico
-Ogni notte l'agente sistema, rinomina e archivia i tuoi file seguendo le tue regole.
+Agents use Claude (the same AI you chat with) but differently: instead of waiting for you to ask a question, they **work on their own**, on fixed schedules, and send you results on **Telegram**.
 
 ---
 
-## Come funziona in tre passi
+## What you can do with MyCow
 
-1. **Crei un agente** dal wizard (click, niente codice)
-2. **Dici cosa deve fare** e quando farlo
-3. **Ricevi i risultati** su Telegram
+> Not sure where to start? These are real examples, ready to use.
+
+### 📰 Get news every morning
+The agent finds the most important news and sends it to you on Telegram at 8:00 AM. You open your phone and the summary is already there.
+
+### 📈 Monitor prices
+Want to know when a product drops in price? The agent checks every hour and only alerts you when something changes.
+
+### 📋 Automatic weekly report
+Every Monday morning you get a summary of what happened during the week — emails, tasks, updates.
+
+### 💡 Smart reminders
+The agent sends you personalized reminders, not stupid notifications — it tells you *why* something is important today.
+
+### 📂 Organize files automatically
+Every night the agent organizes, renames and archives your files following your rules.
 
 ---
 
-## Da dove iniziare
+## How it works in three steps
 
-| Vuoi... | Vai a... |
+1. **Create an agent** from the wizard (click, no code)
+2. **Tell it what to do** and when
+3. **Receive results** on Telegram
+
+---
+
+## Getting started
+
+| You want to... | Go to... |
 |---------|----------|
-| Installare MyCow | [Installazione](Installazione) |
-| Vedere esempi concreti | [Idee — cosa puoi fare](Idee) |
-| Creare il tuo primo agente | [Il tuo primo agente](Primo-Agente) |
-| Capire come parlare agli agenti | [Telegram — i comandi](Telegram) |
-| Qualcosa non funziona | [Domande frequenti](FAQ) |
+| Install MyCow | [Installation](Installation) |
+| See concrete examples | [Ideas — what you can do](Ideas) |
+| Create your first agent | [Your first agent](Your-First-Agent) |
+| Learn how to talk to agents | [Telegram — commands](Telegram) |
+| Something doesn't work | [FAQ](FAQ) |
 
 ---
 
-> **MyCow è gratuito per uso personale.**
-> Licenza Business Source 1.1 — diventa open source dopo 4 anni.
+> **MyCow is free for personal use.**
+> Business Source License 1.1 — becomes open source after 4 years.
