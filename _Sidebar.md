@@ -13,5 +13,6 @@
 **Use MyCow**
 - [Your First Agent](Your-First-Agent)
 - [Ideas — what you can do](Ideas)
+- [Developer Agents](Developer-Agents) — coding workflows
 - [Telegram — commands](Telegram)
 - [FAQ](FAQ)

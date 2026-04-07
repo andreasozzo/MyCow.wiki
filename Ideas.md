@@ -115,6 +115,87 @@ New: "2026 IT services bid"
 
 ---
 
+## 🛠️ Developer Workflows
+
+### Nightly test report
+
+**What it does:** Every midnight, an agent pulls the latest code, runs your test suite, and sends you a Telegram summary: how many tests passed, which failed, and a link to the full log.
+
+**When:** Every night at midnight
+
+**What you receive on Telegram:**
+```
+✅ Tests: 142 passed, 3 failed
+🔴 Failed: auth.test.js (line 45)
+           payment.test.js (lines 12, 78)
+📊 Coverage: 87%
+👉 view full log
+```
+
+**Skills:** `git-workflow`, bash permissions
+
+---
+
+### Automated changelog
+
+**What it does:** Every Friday afternoon, an agent reads the week's git commits, generates a human-readable changelog entry, writes it to `CHANGELOG.md`, and opens a draft PR for your review.
+
+**When:** Every Friday at 3:00 PM
+
+**What you receive on Telegram:**
+```
+📝 Weekly changelog created
+PR: #847 — "Week 14 changelog"
+3 features, 5 bug fixes, 2 docs updates
+👉 view and merge
+```
+
+**Skills:** `git-workflow`
+
+---
+
+### PR review reminder
+
+**What it does:** Every 2 hours, an agent checks your GitHub repository. If a PR has been open for more than 24 hours without a review, it sends you a Telegram nudge with the title and link.
+
+**When:** Every 2 hours
+
+**What you receive on Telegram:**
+```
+⏰ PR waiting for review
+"Refactor: Simplify auth middleware" (#823)
+Waiting since: Tuesday 3:15 PM
+👉 review now
+```
+
+**Skills:** `web-fetch` (to query GitHub), `telegram-notify`
+
+---
+
+### Dependency update digest
+
+**What it does:** Once a week, an agent scans your `package.json` or `requirements.txt`, checks for outdated packages, reads their changelogs via web search, and sends you a curated digest of what's worth upgrading and why.
+
+**When:** Every Monday at 9:00 AM
+
+**What you receive on Telegram:**
+```
+📦 Dependency updates available
+
+🟢 Non-breaking:
+   typescript: 5.1 → 5.5 (minor performance fix)
+   jest: 29.5 → 29.7 (bug fixes)
+
+🟡 Breaking:
+   axios: 0.27 → 1.4 (major rewrite)
+   
+👉 review updates
+```
+
+**Skills:** `brave-search`, `web-fetch`
+
+---
+
 ## How to adapt these examples
 
 Every agent is created from the wizard in a few clicks. You can take one of these examples and modify it:
