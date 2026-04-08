@@ -62,6 +62,34 @@ Your Chat ID is not in the authorized list. Find it with [@userinfobot](https://
 
 ## Agents
 
+### How do I edit CLAUDE.md or cron.yaml?
+
+Open the agent's detail page from the dashboard and scroll to the **Files** section. Use the tabs to switch between `CLAUDE.md`, `cron.yaml`, and the memory files — edit and press **Save**.
+
+You can also edit the files directly on disk: they're plain text files in `agents/<name>/`. Changes are picked up automatically without restarting MyCow.
+
+For the full file structure and field reference, see [Editing Agents](Editing-Agents).
+
+---
+
+### Do file changes require a daemon restart?
+
+No. `CLAUDE.md` and memory files are read at every run. `cron.yaml` is reloaded by the scheduler within ~60 seconds. No restart needed.
+
+---
+
+### Telegram replies to the wrong agent when I have multiple agents
+
+If a message arrives without a matching `telegram_chat_id`, MyCow falls back to the first agent alphabetically. To set an explicit default, add this to your `.env`:
+
+```
+TELEGRAM_DEFAULT_AGENT=your-agent-name
+```
+
+You can also set this from **Settings** → Telegram section in the dashboard.
+
+---
+
 ### Agent doesn't run at the scheduled time
 
 1. MyCow must be running — keep the terminal open with `mycow start`

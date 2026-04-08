@@ -326,9 +326,10 @@ Check:
 ## Next Steps
 
 1. Pick one example above
-2. Create the agent folder with `CLAUDE.md` and `cron.yaml`
-3. Test in the web UI (or `/run agent-name` on Telegram)
-4. Adjust the prompt based on your project's structure
-5. Enable the cron and let it run
+2. Create the agent with the wizard (dashboard → **+ New Agent**)
+3. Open the agent's detail page → **Files** tab to edit `CLAUDE.md` and `cron.yaml` directly from the browser
+4. Test with `/run agent-name` on Telegram or the **Run** button in the dashboard
+5. Adjust the prompt based on your project's structure
+6. Enable the cron and let it run
 
-For more details, see [docs/AGENTS.md](../docs/AGENTS.md) and [docs/SKILLS.md](../docs/SKILLS.md).
+For the full file reference (all fields, memory files, permissions), see [Editing Agents](Editing-Agents).

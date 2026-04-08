@@ -14,5 +14,6 @@
 - [Your First Agent](Your-First-Agent)
 - [Ideas — what you can do](Ideas)
 - [Developer Agents](Developer-Agents) — coding workflows
+- [Editing Agents](Editing-Agents) — files, cron, memory
 - [Telegram — commands](Telegram)
 - [FAQ](FAQ)

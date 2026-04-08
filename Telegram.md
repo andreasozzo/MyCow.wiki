@@ -124,6 +124,22 @@ Agent: Sure! Here are the latest Premier League news...
 
 ---
 
+## Multiple agents
+
+When you write a free message (not a `/` command), MyCow routes it to the agent whose `telegram_chat_id` matches your chat. If no match is found, it falls back to the default agent.
+
+**To set a default agent**, add this to your `.env`:
+
+```
+TELEGRAM_DEFAULT_AGENT=agent-name
+```
+
+Or set it from the dashboard → **Settings** → Telegram section.
+
+Without a default configured, MyCow picks the first agent alphabetically. If you have multiple agents, it's recommended to configure this explicitly to avoid surprises.
+
+---
+
 ## I'm not receiving messages — what to do
 
 1. Send `/status` to the bot — if it responds, the bot is working
